@@ -1,4 +1,4 @@
-# The CMECS Catalog[[_TOC_]]
+# The CMECS Catalog
 The Coastal and Marine Ecological Classification Standard (CMECS) Catalog is the authoritative collection of ecological units (terms + definitions) and unit relationships (the CMECS framework).
 
 ## Versions
