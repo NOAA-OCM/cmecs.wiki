@@ -1,11 +1,12 @@
-The Coastal and Marine Ecological Classification Standard (CMECS) Catalog is the authoritative collection of ecological units (terms + definitions) and unit relationships (the CMECS framework). The CMECS Catalog was originally created by [NatureServe](https://www.natureserve.org/products/coastal-and-marine-ecological-classification-standard-cmecs) as a Microsoft Access database, which can be downloaded from the [NOAA Institutional Repository](https://repository.library.noaa.gov/view/noaa/27552#tabs-3).
+The Coastal and Marine Ecological Classification Standard (CMECS) Catalog is the authoritative collection of ecological units (terms + definitions) and unit relationships (the CMECS framework). 
+
+The CMECS Catalog was originally created by [NatureServe](https://www.natureserve.org/products/coastal-and-marine-ecological-classification-standard-cmecs) as a Microsoft Access database, which can be downloaded from the [NOAA Institutional Repository](https://repository.library.noaa.gov/view/noaa/27552#tabs-3).
+
+### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/tree/SCWG-interim/CMECS_1.0.0)
+Contains the CMECS unit terms, definitions, and framework as published in the FGDC-STD-018-2012 document. *All mentions of page numbers, section numbers, figures, and tables in the CMECS Catalog are references to the CMECS FGDC-STD-018-2012 document, unless otherwise noted.*
 
 
 
-
-
-### Future Releases
-Upcoming releases are planned for updates to the Biotic and Geoform Components.
 ## Versions
 MAJOR versions will be assigned for the first published release and for completely-reviewed and updated releases.
 
@@ -13,8 +14,7 @@ MINOR versions will be assigned for releases that include changes to one or many
 
 PATCH versions will be assigned to releases that include editorial corrections, new or revised guidance or other annotation information but DO NOT include changes to units or hierarchy.
 
-### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/tree/SCWG-interim/CMECS_1.0.0)
-Contains the CMECS unit terms, definitions, and framework as published in the FGDC-STD-018-2012 document. *All mentions of page numbers, section numbers, figures, and tables in the CMECS Catalog are references to the CMECS FGDC-STD-018-2012 document, unless otherwise noted.*
+
 
 Available as 
 The CMECS unit terms and definitions as published in the FGDC-STD-018-2012 document are available as .csv files in the CMECS_2012_csv repo folder.
