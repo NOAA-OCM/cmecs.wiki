@@ -17,6 +17,8 @@ The Coastal and Marine Ecological Classification Standard (CMECS) Catalog is the
 
 
 
+
+
 ### Future Releases
 Upcoming releases are planned for updates to the Biotic and Geoform Components.
 
