@@ -1,4 +1,4 @@
-Following best practices from https://semver.org/
+The CMECS Catalog follows recommended practices from https://semver.org/
 
 For CMECS:
 - MAJOR versions assigned for the first published release and for completely-reviewed and updated releases (corresponds to FGDC recommended 5-year review cycle, requires external peer review). 
