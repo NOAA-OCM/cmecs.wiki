@@ -14,8 +14,8 @@ The CMECS Catalog follows many Semantic Versioning Specification (SemVer, [semve
     - 1.2.0 will be the release that includes changes to Biotic Component units and hierarchy, unit additions, unit deprecations, and added annotations.
     - 1.3.0 will be the release that includes changes to Geoform Component units and hierarchy, unit additions, unit deprecations, and added annotations.
 - PATCH versions are assigned for releases that include editorial corrections, new or revised guidance or other annotation information but DO NOT include changes to units or hierarchy. For example,
-     - 2.0.1 would be assigned to a release that includes only editorial corrections or new annotations, etc.  
-    
+     - 2.0.1 would be assigned to a release that includes only editorial corrections or new annotations, etc.
+
 ## CMECS Catalog Versions    
 
 ### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
@@ -23,3 +23,10 @@ The CMECS units as published in [FGDC-STD-018-2012](https://repository.library.n
 
 ### [Version 1.1.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/tree/SCWG-interim/CMECS_1.1.0)
 Contains updates to the Substrate Component units and framework.
+
+## About Unit Status and Types of Changes 
+
+CMECS units may undergo various types of changes from version to version. Listed below are the types of changes that may occur and the types of unit status, which have been adapted from the . Each original CMECS unit is assigned a unique Unit Code (CMECS_XXXXXXXX). Certain types of changes require issuance of a new Unit Code or a Unit Code deprecation.
+### Unit Status
+- **Original Unit** A type that has been recorded in the database as a result of de novo classification. It's origin is not the result of lumping, splitting or redefining the concept of any pre-existing types in the classification recorded in the database. Types that are conceptually derived from pre-existing types in the literature that did not have associated database records are also "original" types. In other words, there has never been a record for the type or its "parent" type(s) in the database. 
+  
