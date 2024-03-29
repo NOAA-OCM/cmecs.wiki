@@ -10,14 +10,12 @@ The CMECS Catalog follows many Semantic Versioning Specification (SemVer, [semve
     - Version 2.0.0, when released, will be the version that has undergone the first complete review of all settings, components, and modifiers, including editorial changes and guidance additions. This review is underway but not yet complete. 
     - Version 3.0.0 will be the version that has undergone a second complete review of all settings, components, and modifiers, including editorial changes and guidance additions. This review cycle will not be initiated for several years.
 - MINOR versions are assigned for releases that include changes to one or many units, unit additions and deprecations, or changes to the CMECS framework. These changes can be adopted and released at any time and do not have to conform to any specific cycle, but efforts will be made to compile incremental changes into as few releases as possible. For example,
-    - 1.1.0 will be the release that contains the changes proposed by the Substrate Work Group, including multiple changes to units and hierarchy, unit additions, unit deprecations, added annotations.
-    - 1.2.0 will be the release that contains the changes proposed by the Biotic Work Group, including multiple changes to units and hierarchy, unit additions, unit deprecations, added annotations.
-    - 1.3.0 will be the release that contains the changes proposed by the Geoform Work Group, including multiple changes to units and hierarchy, unit additions, unit deprecations, added annotations.
-
-
-
+    - 1.1.0 will be the release that includes changes to Substrate Component units and hierarchy, unit additions, unit deprecations, and added annotations.
+    - 1.2.0 will be the release that includes changes to Biotic Component units and hierarchy, unit additions, unit deprecations, and added annotations.
+    - 1.3.0 will be the release that includes changes to Geoform Component units and hierarchy, unit additions, unit deprecations, and added annotations.
+- PATCH versions are assigned for releases that include editorial corrections, new or revised guidance or other annotation information but DO NOT include changes to units or hierarchy. For example,
+     - 2.0.1 would be assigned to a release that includes only editorial corrections or new annotations, etc.  
     
-
 ## CMECS Catalog Versions    
 
 ### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
