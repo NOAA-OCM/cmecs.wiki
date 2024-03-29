@@ -2,6 +2,12 @@ The Coastal and Marine Ecological Classification Standard (CMECS) Catalog is the
 
 The CMECS Catalog was originally created by [NatureServe](https://www.natureserve.org/products/coastal-and-marine-ecological-classification-standard-cmecs) as a Microsoft Access database, and represents the CMECS units as published in the FGDC-STD-018-2012 document. It can be downloaded from the [NOAA Institutional Repository](https://repository.library.noaa.gov/view/noaa/27552#tabs-3).
 
+## About Versions and Releases
+
+The CMECS Catalog follows many Semantic Versioning Specification (SemVer [semver.org](https://semver.org/)) recommendations, which provide a clear strategy for managing and publishing the various types of changes made over the Catalog's lifecycle. 
+
+    
+
 ## CMECS Catalog Versions    
 
 ### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
