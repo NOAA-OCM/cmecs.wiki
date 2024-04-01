@@ -16,7 +16,7 @@ The CMECS Catalog follows many Semantic Versioning Specification (SemVer, [semve
 - PATCH versions are assigned for releases that include editorial corrections, new or revised guidance or other annotation information but DO NOT include changes to units or hierarchy. For example,
      - 2.0.1 would be assigned to a release that includes only editorial corrections or new annotations, etc.
 
-## CMECS Catalog Versions    
+## CMECS Catalog Releases    
 
 ### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
 The CMECS units as published in [FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552).
