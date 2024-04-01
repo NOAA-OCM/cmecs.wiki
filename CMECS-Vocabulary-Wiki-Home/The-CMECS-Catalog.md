@@ -18,10 +18,10 @@ The CMECS Catalog follows many Semantic Versioning Specification (SemVer, [semve
 
 ## CMECS Catalog Releases    
 
-### [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
+### [Version 1.0.0 Release Package](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/releases/v1.0.0)
 The CMECS units as published in [FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552).
 
-### [Version 1.1.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/tree/SCWG-interim/CMECS_1.1.0)
+### [Version 1.1.0 Release Package](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/tree/SCWG-interim/CMECS_1.1.0)
 Contains updates to the Substrate Component units and framework.
 
 ## About Unit Status and Types of Changes 
