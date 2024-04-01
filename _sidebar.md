@@ -7,7 +7,6 @@
 
 <details><summary>[**The CMECS Catalog**](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/wikis/CMECS-Vocabulary-Wiki-Home/The-CMECS-Catalog)</summary>
 
- - [CMECS Catalog Versions](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/wikis/CMECS-Vocabulary-Wiki-Home/The-CMECS-Catalog#cmecs-catalog-versions)
  - [About Versions and Releases](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/wikis/CMECS-Vocabulary-Wiki-Home/The-CMECS-Catalog#about-versions-and-releases)
  - [CMECS Catalog Versions](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/wikis/CMECS-Vocabulary-Wiki-Home/The-CMECS-Catalog#cmecs-catalog-versions) 
      - [Version 1.0.0](https://git.ncei.noaa.gov/kate.rose/cmecs_vocabulary/-/wikis/CMECS-Vocabulary-Wiki-Home/The-CMECS-Catalog#version-100)
