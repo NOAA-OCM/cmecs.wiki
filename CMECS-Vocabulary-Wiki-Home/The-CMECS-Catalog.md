@@ -26,7 +26,23 @@ Contains updates to the Substrate Component units and framework.
 
 ## About Unit Status and Types of Changes 
 
-CMECS units may undergo various types of changes from version to version. Listed below are the types of changes that may occur and the types of unit status, which have been adapted from the . Each original CMECS unit is assigned a unique Unit Code (CMECS_XXXXXXXX). Certain types of changes require issuance of a new Unit Code or a Unit Code deprecation.
+CMECS units may undergo various types of changes from version to version. Listed below are the unit status and the types of changes that may occur. Each original CMECS unit is assigned a unique Unit Identifier (CMECS_XXXXXXXX). Certain types of changes require issuance of a new Unit ID or a Unit ID deprecation. Units retain their Unit IDs until they are modified in a way that alters the fundamental meaning, or concept, of the unit. When units are deprecated, they are removed from the CMECS classification but remain members of the CMECS Catalog so that they can be referenced by works that have used earlier versions. 
+  
 ### Unit Status
-- **Original Unit** A type that has been recorded in the database as a result of de novo classification. It's origin is not the result of lumping, splitting or redefining the concept of any pre-existing types in the classification recorded in the database. Types that are conceptually derived from pre-existing types in the literature that did not have associated database records are also "original" types. In other words, there has never been a record for the type or its "parent" type(s) in the database. 
+- **Original Unit** A unit that has been added to the CMECS Catalog for the first time at any point in the Catalog's life-cycle. All units published in the FGDC-STD-018-2012 document are considered Original Units until they are modified in a way that alters the fundamental meaning, or concept, of the unit. Units that are added to the Catalog in subsequent versions are considered Original Units if they represent new concepts and are not the result of lumping, splitting, or other re-definition of a predecessor unit's concept. 
+- **Deprecated Unit** A unit that has been removed from the CMECS classification as a result of a significant change in concept that does not produce a Derived Unit.  Deprecated Units remain in the CMECS Catalog so that they can be referenced by works that have used earlier versions. 
+- **Derived Unit** A unit that originates as the result of lumping or splitting existing (predecessor) units, or changing levels up or down, or moving laterally in the hierarchy.
+
+### Types of Change
+- **Addition** An Original Unit is added to the CMECS classification and Catalog and is assigned a unique Unit Code.
+- **Deprecation** A unit is removed from the CMECS classification, but remains a member of the CMECS Catalog along with its Unit Code.
+- **Split** A single unit is divided into multiple new units as the result of a conceptual change to the predecessor unit. The Unit ID of the predecessor unit may be retained by one of the derived units; unique Unit IDs may also be assigned to additional derived units. 
+- **Lump** Multiple predecessor units are combined into a single unit, which represents a new or modified concept within the CMECS classification. The Unit ID of one of the predecessor units may be retained by the derived unit, or all predecessor Unit IDs may be deprecated and a new Unit ID assigned to the derived unit.
+- **Complex Split/Lump** Multiple predecessor units are both split and lumped as the result of conceptual changes to form multiple new units. Unique Unit IDs may be assigned or deprecated.
+- **Change in Level** A type of membership change where a unit is moved either up or down from one level of the hierarchy to another as necessitated by conceptual changes to other units. No change to the Unit ID is necessary.
+- **Membership Change** A unit moves laterally within the hierarchy, but does not change conceptually  (e.g., a biotic community moves from one biotic group to another.) No change to the Unit ID is necessary.
+- **Name Change** The name of the unit is changed. This includes changes to accommodate prevailing usage (eg. starfish becomes seastar), but not corrections to typographical errors. No change to the Unit ID is necessary.
+- **Attribute Change** Addition of new attributes and content changes or corrections to any other attribute of the unit (e.g., adding new implementation guidance, references.) No change to the Unit ID is necessary.
+- **Editorial Change** Changes that correct typographic errors and grammar, or that clarify existing text. No change to the Unit ID is necessary.
+
   
