@@ -27,7 +27,7 @@ _*All mentions of page numbers, section numbers, figures, and tables in the CMEC
 *Click on file links to view in browser window. Click on Download icon in upper right corner of browser window file header to download.*
 
 - A summary of files in the directory
-  - [About_CMECS_Catalog_v1.1.0_Files](https://github.com/NOAA-OCM/cmecs/main/github/CMECS_Catalog_v1.1.0/About_CMECS_Catalog_v1.1.0_Files.md)
+  - [About_CMECS_Catalog_v1.1.0_Files](https://github.com/NOAA-OCM/cmecs/blob/main/CMECS_Catalog_v1.1.0/About_CMECS_Catalog_v1.1.0_Files.md)
 
 - A list of the changes made from v1.0.0 to v1.1.0
   - [Changes_1.0.0_to_1.1.0.pdf](https://github.com/NOAA-OCM/cmecs/blob/main/CMECS_Catalog_v1.1.0/Changes_1.0.0_to_1.1.0.pdf)
