@@ -1,4 +1,4 @@
-New versions of the CMECS Catalog are released when changes (as described in the [About Versions and Releases section](wiki/About-the-CMECS-Catalog#about-versions-and-releases) of this Wiki) are approved and adopted by the CMECS Implementation Group.
+New versions of the CMECS Catalog are released when changes (as described in the [About Versions and Releases section](https://github.com/NOAA-OCM/cmecs/wiki/About-the-CMECS-Catalog#about-versions-and-releases) of this Wiki) are approved and adopted by the CMECS Implementation Group.
 
 Version releases contain the CMECS classification **at that point in time**. Files include the CMECS Catalog cmecs.xml file, and CSV, XLXS, PDF and Markdown formats. 
 
