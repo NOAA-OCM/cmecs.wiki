@@ -1,6 +1,6 @@
 New versions of the CMECS Catalog are released when changes (as described in the [About Versions and Releases section](https://github.com/NOAA-OCM/cmecs/wiki/About-the-CMECS-Catalog#about-versions-and-releases) of this Wiki) are approved and adopted by the CMECS Implementation Group.
 
-Version releases contain the CMECS classification **at that point in time**. Files include the CMECS Catalog cmecs.xml file, and CSV, XLXS, PDF and Markdown formats. 
+Version releases contain the CMECS classification **at that point in time**. Files include the CMECS Catalog cmecs.owl file, and CSV, XLXS, PDF and Markdown formats. 
 
 These files are included in the zip files for each release, as well as in the respective directory folders for each release in this GitHub. Links are provided below.  
 
@@ -20,7 +20,7 @@ See [Changes_1.0.0_TO_1.1.0](https://github.com/NOAA-OCM/cmecs/blob/main/CMECS_C
 _*All mentions of page numbers, section numbers, figures, and tables in the CMECS Catalog are references to the [FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552) document, unless otherwise noted.*_
 
 **The Release Package Contains**
-- The CMECS Catalog v1.1.0 RDF/OWL- cmecs.xml _(downloadable in release package only)_
+- The CMECS Catalog v1.1.0 RDF/OWL- cmecs.owl _(downloadable in release package only)_
 
 *The following files are **also** available in the [CMECS_Catalog_v1.1.0 directory folder](https://github.com/NOAA-OCM/cmecs/tree/main/CMECS_Catalog_v1.1.0)*
 
@@ -65,12 +65,12 @@ The [Interim Materials- Substrate Component Approved Changes](https://github.com
 The CMECS units as published in [FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552).
 - The CMECS Catalog Microsoft Access database content was exported to .csv.
 - [Component and Unit Codes](https://repository.library.noaa.gov/view/noaa/27552/noaa_27552_DS4.xlsx) for each unit were added to the .csv files (see also the [CMECS Coding System Approach document](https://repository.library.noaa.gov/view/noaa/27552/noaa_27552_DS6.pdf)), and minor editorial corrections were made.
-- The .csv files were imported into the [Protege Desktop application](https://github.com/protegeproject/protege) using the [Cellfie plug-in](https://github.com/protegeproject/cellfie-plugin) and saved in the cmecs.xml ontology file.
+- The .csv files were imported into the [Protege Desktop application](https://github.com/protegeproject/protege) using the [Cellfie plug-in](https://github.com/protegeproject/cellfie-plugin) and saved in the cmecs.owl ontology file.
 
 _*All mentions of page numbers, section numbers, figures, and tables in the CMECS Catalog are references to the [FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552) document, unless otherwise noted.*_
 
 **The Release Package Contains**
-- The CMECS Catalog v1.0.0 RDF/OWL- cmecs.xml _(downloadable in release package only)_
+- The CMECS Catalog v1.0.0 RDF/OWL- cmecs.owl _(downloadable in release package only)_
 
 *The following files are **also** available in the [CMECS_Catalog_v1.0.0 directory folder](https://github.com/NOAA-OCM/cmecs/tree/main/CMECS_Catalog_v1.0.0)*
 
