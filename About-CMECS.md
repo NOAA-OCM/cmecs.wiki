@@ -2,9 +2,6 @@ CMECS ([FGDC-STD-018-2012](https://repository.library.noaa.gov/view/noaa/27552))
 
 For more information about CMECS, including technical guidance and classification examples, visit the [NOAA Integrated Ocean and Coastal Mapping (IOCM) team's CMECS webpage](https://iocm.noaa.gov/standards/cmecs-home.html). 
 
-# Maintaining CMECS and Proposing Changes
-CMECS follows a Dynamic Standard Process to review and adopt changes that are proposed by the CMECS user community when necessary. More information about CMECS maintenance can be found on the [NOAA National Centers for Environmental Information (NCEI) CMECS webpage](https://www.ncei.noaa.gov/products/coastal-marine-ecological-classification-standard) under the **Vocabulary Maintenance** section, along with instructions for proposing revisions to CMECS and a form for submitting proposals.
-
 # The CMECS Document 
 The [CMECS document (FGDC-STD-018-2012)](https://repository.library.noaa.gov/view/noaa/27552) contains the CMECS unit terms and definitions (as of the time of publication) along with scientific context and rationale, implementation guidance, examples and illustrations. This document is the source for the content in the CMECS Catalog, Version 1.0.0. *All mentions of page numbers, section numbers, figures, and tables in the CMECS Catalog are references to the CMECS FGDC-STD-018-2012 document, unless otherwise noted.*   
 
