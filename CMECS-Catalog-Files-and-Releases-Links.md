@@ -26,20 +26,21 @@ See the [Version 1.1.1 release page](https://github.com/NOAA-OCM/cmecs/releases/
 **The Release Package Contains**
 - The CMECS Catalog v1.1.1 RDF/OWL- cmecs.owl _(downloadable in release package only)_
 
-#### A summary of files in this directory
+**A summary of files in this directory**
 - [About_CMECS_Catalog_v1.1.1_Files.md](About_CMECS_Catalog_v1.1.1_Files.md)
 - [About_CMECS_Catalog_v1.1.1_Files.pdf](About_CMECS_Catalog_v1.1.1_Files.pdf)
 
-#### A list of the changes made from v1.1.0 to v1.1.1
+**A list of the changes made from v1.1.0 to v1.1.1**
 - [Changes_1.1.0_to_1.1.1.pdf](Changes_1.1.0_to_1.1.1.pdf)
 - [Changes_1.1.0_to_1.1.1.md](Changes_1.1.0_to_1.1.1.md)
 
-#### Side-by-side comparison of Unit Codes from v.1.0.0 to v1.1.1
-- [CMECS_1.1.1_UnitCode_Crosswalk.xlsx](CMECS_1.1.1_UnitCode_Crosswalk.xlsx) 
-#### Side-by-side Comparison Tables of the changes to the Substrate Component adopted in v1.1.0
+**Side-by-side comparison of Unit Codes from v.1.0.0 to v1.1.1**
+- [CMECS_1.1.1_UnitCode_Crosswalk.xlsx](CMECS_1.1.1_UnitCode_Crosswalk.xlsx)
+ 
+**Side-by-side Comparison Tables of the changes to the Substrate Component adopted in v1.1.0**
 - [SC_Comparison_Tables_v1.0.0-v1.1.0.xlsx](SC_Comparison_Tables_v1.0.0-v1.1.0.xlsx)
 
-#### Individual CSV files of CMECS Settings, Components, Modifers
+**Individual CSV files of CMECS Settings, Components, Modifers**
 - Aquatic Settings: [CMECS_Catalog_v1.1.1-AS.csv](CMECS_Catalog_v1.1.1-AS.csv)
 - Biogeographic Settings: [CMECS_Catalog_v1.1.1-BS.csv](CMECS_Catalog_v1.1.1-BS.csv)
 - Biotic Component: [CMECS_Catalog_v1.1.1-BC.csv](CMECS_Catalog_v1.1.1-BC.csv)
@@ -49,10 +50,10 @@ See the [Version 1.1.1 release page](https://github.com/NOAA-OCM/cmecs/releases/
 - Modifiers: [CMECS_Catalog_v1.1.1-Modifiers.csv](CMECS_Catalog_v1.1.1-Modifiers.csv)
 - **NEW TO THIS VERSION** Obsolete Units: [CMECS_Catalog_v1.1.1-Obsolete.csv](CMECS_Catalog_v1.1.1-Obsolete.csv) 
 
-#### Single CSV file of the complete CMECS Catalog v1.1.1 of units (CMECS Settings, Components, Modifers unified in a common hierarchy)
+**Single CSV file of the complete CMECS Catalog v1.1.1 of units** (CMECS Settings, Components, Modifers unified in a common hierarchy)
 - [CMECS_Catalog_v1.1.1-All.csv](CMECS_Catalog_v1.1.1-All.csv)
 
-#### Excel Workbook containing sheets with individual and unified tables for the complete CMECS Catalog v1.1.1 of units (CMECS Settings, Components, Modifers, Obsolete Units) 
+**Excel Workbook containing sheets with individual and unified tables for the complete CMECS Catalog v1.1.1 of units** (CMECS Settings, Components, Modifers, Obsolete Units) 
 - [CMECS_Catalog_v1.1.1.xlsx](CMECS_Catalog_v1.1.1.xlsx)
 </details> 
 
