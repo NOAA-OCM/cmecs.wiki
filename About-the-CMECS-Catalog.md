@@ -4,7 +4,9 @@ The CMECS Catalog was originally created by [NatureServe](https://www.natureserv
 
 The **CMECS Catalog** [cmecs.owl](https://github.com/NOAA-OCM/cmecs/tree/main/src) file the complete representation of the CMECS classification. It contains all units that are or have been members of the CMECS classification throughout its lifecycle, as well as various annotations that provide metadata for each unit that enable Findability, Accessibility, Interoperability, and Reuse (FAIR, https://www.go-fair.org/fair-principles/). The cmecs.owl file is stored and managed in a Git repository; authoritative versions are publicly released via this GitHub site as changes are made. Version releases also include the CMECS Catalog in CSV and XLXS formats. A browsable text output of the CMECS Catalog ecological units and implementation guidance, the [**CMECS Thesaurus**](https://github.com/NOAA-OCM/cmecs/wiki/CMECS-Thesaurus-Quick-Link), is also available in PDF and MD formats. 
 
-See the [Files and Releases](https://github.com/NOAA-OCM/cmecs/wiki/CMECS-Catalog-Files-and-Releases-Links) page of this Wiki for a guide and links to these files. 
+See the [Files and Releases](https://github.com/NOAA-OCM/cmecs/wiki/CMECS-Catalog-Files-and-Releases-Links) page of this Wiki for a guide and links to these files.
+
+### _NEW: The most recent version of the CMECS Catalog is available to browse on [EcoPortal](https://ecoportal.lifewatch.eu/ontologies/CMECS)_
 
 ## About Versions and Releases
 
