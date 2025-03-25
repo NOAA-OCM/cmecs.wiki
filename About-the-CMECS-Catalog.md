@@ -6,7 +6,7 @@ The **CMECS Catalog** [cmecs.owl](https://github.com/NOAA-OCM/cmecs/tree/main/sr
 
 See the [Files and Releases](https://github.com/NOAA-OCM/cmecs/wiki/CMECS-Catalog-Files-and-Releases-Links) page of this Wiki for a guide and links to these files.
 
-### _NEW: The most recent version of the CMECS Catalog is available to browse on [EcoPortal](https://ecoportal.lifewatch.eu/ontologies/CMECS)_
+**_NEW: The most recent version of the CMECS Catalog is available to browse on [EcoPortal](https://ecoportal.lifewatch.eu/ontologies/CMECS)_**
 
 ## About Versions and Releases
 
